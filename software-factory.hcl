@@ -15,7 +15,7 @@ env = {
   "SOFTWARE_FACTORY_ROOT": "${root}",
 }
 
-version "0.1.1" "0.2.0" "0.2.1" "0.2.2" {
+version "0.1.1" "0.2.0" "0.2.1" "0.2.2" "0.3.0" {
   auto-version {
     github-release = "BrianJOC/software-factory"
   }
@@ -38,6 +38,10 @@ sha256sums = {
   "https://github.com/BrianJOC/software-factory/releases/download/v0.2.2/software-factory-v0.2.2-darwin-arm64.tar.gz": "a7019d636844184bb0588789b945cbd59f79c4d200c75b6d4b240c98a164173c",
   "https://github.com/BrianJOC/software-factory/releases/download/v0.2.2/software-factory-v0.2.2-linux-amd64.tar.gz": "ac0e4a5960a878eb1f44b907c32dc43feb07aa779527ee18d94703ce9bc172a1",
   "https://github.com/BrianJOC/software-factory/releases/download/v0.2.2/software-factory-v0.2.2-linux-arm64.tar.gz": "d910df229c3368f336cba1f49619f099825ee4b88c5a17668a67c1bedaac11e1",
+  "https://github.com/BrianJOC/software-factory/releases/download/v0.3.0/software-factory-v0.3.0-darwin-amd64.tar.gz": "d1e677b2329e5e8d382a655b77257e3d3057fb08e40654df4e125ca9554e5da0",
+  "https://github.com/BrianJOC/software-factory/releases/download/v0.3.0/software-factory-v0.3.0-darwin-arm64.tar.gz": "0efc68ddfe1f59dda905082f075ca18fedbc87f861d1fbfafe4f10159194536d",
+  "https://github.com/BrianJOC/software-factory/releases/download/v0.3.0/software-factory-v0.3.0-linux-amd64.tar.gz": "45b8172f250c6dd2bb22349e413708dbfac4e6738e5b324a26ea3449568f38ad",
+  "https://github.com/BrianJOC/software-factory/releases/download/v0.3.0/software-factory-v0.3.0-linux-arm64.tar.gz": "2dc084ac5489fc5e3e6d3c7861eb40d1327b5dd207b6fdf598aaddecda6e0007",
 }
 
 test = "validate-factory --bundle --strict --check-recipes --root ${root}"
